@@ -1,0 +1,26 @@
+info:
+  name: createtransaksi
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: 127.0.0.1:3000/transactions
+  body:
+    type: json
+    data: |-
+      {
+        "type" : "DEPOSIT",
+        "channel_id" : 3,
+        "amount" : 500000,
+        "cash_in" : 502000
+      }
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4NTEyOTQ5MywiZXhwIjoxNzg1MTMwMzkzfQ.v0yj1jjZkn0kr9K13_MDj4f1HTbxmZq_tf0ha3lm4-s
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
